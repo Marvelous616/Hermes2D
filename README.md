@@ -1,2 +1,2 @@
 # Hermes2D
-A simple sdl3 based game engine.
+A simple SDL3 based game engine.
