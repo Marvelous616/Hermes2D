@@ -1,3 +1,4 @@
+#pragma once
 #include <game_object.hpp>
 #include <glm/ext/vector_float2.hpp>
 #include <glm/glm.hpp>

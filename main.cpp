@@ -8,9 +8,10 @@
 #include <SDL3/SDL_render.h>
 #include <SDL3/SDL_video.h>
 #include <SimpleGameObject.hpp>
+#include <player.hpp>
 
 int main(int argc, char *argv[]) {
-  SimpleGameObject player = SimpleGameObject(100, 100);
+  player p1 = player(100, 100);
 
   SDL_SetAppMetadata("hermes2d", "0.0", "com.dainsleif.hermes2d");
 
@@ -46,31 +47,16 @@ int main(int argc, char *argv[]) {
       case SDL_EVENT_KEY_DOWN:
         if (event.key.repeat)
           break;
-        switch (event.key.key) {
-        case SDLK_W:
-          player.position.y -= 100;
-          break;
-        case SDLK_A:
-          player.position.x -= 100;
-          break;
-        case SDLK_S:
-          player.position.y += 100;
-          break;
-        case SDLK_D:
-          player.position.x += 100;
-          break;
-        }
+        p1.input_handler(event);
       }
     }
+
     SDL_SetRenderDrawColorFloat(renderer, 0, 0, 0, 1);
     SDL_RenderClear(renderer);
-    // draw ze square
     SDL_SetRenderDrawColorFloat(renderer, 1, 1, 1, 1);
-    SDL_FRect rect{player.position.x, player.position.y, 100, 100};
-    SDL_RenderFillRect(renderer, &rect);
+    p1.draw(renderer);
     SDL_RenderPresent(renderer);
   }
-
   SDL_DestroyRenderer(renderer);
   SDL_DestroyWindow(window);
   SDL_Quit();
