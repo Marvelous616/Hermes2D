@@ -8,13 +8,13 @@
 #include <SDL3/SDL_rect.h>
 #include <SDL3/SDL_render.h>
 #include <SDL3/SDL_stdinc.h>
+#include <SDL3/SDL_surface.h>
 #include <SDL3/SDL_timer.h>
 #include <SDL3/SDL_video.h>
 #include <SimpleGameObject.hpp>
 #include <player.hpp>
 
 int main(int argc, char *argv[]) {
-  player p1 = player(100, 100);
 
   SDL_SetAppMetadata("hermes2d", "0.0", "com.dainsleif.hermes2d");
 
@@ -25,11 +25,12 @@ int main(int argc, char *argv[]) {
 
   SDL_Window *window = nullptr;
   SDL_Renderer *renderer = nullptr;
-  int width = 1920;
-  int height = 1080;
+  int width = 2560;
+  int height = 1600;
 
   if (!SDL_CreateWindowAndRenderer("renderer", width, height,
-                                   SDL_WINDOW_RESIZABLE, &window, &renderer)) {
+                                   SDL_WINDOW_RESIZABLE | SDL_WINDOW_FULLSCREEN,
+                                   &window, &renderer)) {
     SDL_Log("SDL: Couldn't create window/render: %S", SDL_GetError());
     SDL_Quit();
     return 1;
@@ -41,6 +42,10 @@ int main(int argc, char *argv[]) {
   bool running = true;
   Uint64 last = SDL_GetTicksNS(), now, frame_time;
   Uint64 frame_cap = 16 * 1e6; // 16ms ~ 60fps
+  SDL_Texture *target = SDL_CreateTexture(renderer, SDL_PIXELFORMAT_RGBA8888,
+                                          SDL_TEXTUREACCESS_TARGET, 512, 320);
+  SDL_SetTextureScaleMode(target, SDL_SCALEMODE_NEAREST);
+  player p1 = player(100, 100, renderer);
   while (running) {
     now = SDL_GetTicksNS();
     SDL_Event event;
@@ -58,10 +63,14 @@ int main(int argc, char *argv[]) {
     frame_time = now - last;
     p1.inp_handler_buff(keybuff, frame_time);
 
-    SDL_SetRenderDrawColorFloat(renderer, 0, 0, 0, 1);
+    SDL_SetRenderTarget(renderer, target);
+
+    SDL_SetRenderDrawColor(renderer, 255, 255, 255, 255);
     SDL_RenderClear(renderer);
-    SDL_SetRenderDrawColorFloat(renderer, 1, 1, 1, 1);
+
     p1.draw(renderer);
+    SDL_SetRenderTarget(renderer, nullptr);
+    SDL_RenderTexture(renderer, target, nullptr, nullptr);
     SDL_RenderPresent(renderer);
 
     if ((frame_time) < frame_cap) {

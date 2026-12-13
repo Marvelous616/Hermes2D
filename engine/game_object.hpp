@@ -1,4 +1,4 @@
-#pragma namespace
+#pragma once
 #include <cstdint>
 
 class GameObject {
