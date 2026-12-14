@@ -1,0 +1,7 @@
+<map id="player::player" name="player::player">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,43,105,69"/>
+<area shape="rect" id="Node000002" href="$classSimpleGameObject.html#ab73b4951a7876457b6c250843dd04406" title=" " alt="" coords="153,5,335,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,46,139,42,135,44,106,51"/>
+<area shape="rect" id="Node000003" href="$classSprite.html#a03ea660b2e77213c9ae05830bfdfbc5d" title=" " alt="" coords="195,72,292,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="105,61,182,74,177,77,105,66"/>
+</map>

@@ -1,0 +1,15 @@
+\doxysection{Input\+Handler.\+hpp}
+\hypertarget{InputHandler_8hpp_source}{}\label{InputHandler_8hpp_source}\index{engine/InputHandler.hpp@{engine/InputHandler.hpp}}
+\doxymbox{\hyperlink{InputHandler_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <SDL3/SDL.h>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <SDL3/SDL\_keyboard.h>}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classInputHandler}{InputHandler}}\ \{}
+\DoxyCodeLine{00006\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00007\ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ *\doxymbox{\hyperlink{classInputHandler_a63159b6a81a06e945b4f76a8ab27a7be}{keyboard\_buffer}};}
+\DoxyCodeLine{00008\ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ *\doxymbox{\hyperlink{classInputHandler_a76614918b56365142087202481743848}{get\_keyboard\_state}}()\ \{\ \textcolor{keywordflow}{return}\ SDL\_GetKeyboardState(NULL);\ \}}
+\DoxyCodeLine{00009\ \};}
+
+\end{DoxyCode}

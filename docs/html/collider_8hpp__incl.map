@@ -1,0 +1,7 @@
+<map id="engine/collider.hpp" name="engine/collider.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="103,5,231,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,80,174,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,32,115,71,112,67,151,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="198,80,290,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,30,222,69,217,69,179,35"/>
+</map>

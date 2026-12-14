@@ -1,0 +1,150 @@
+\doxysection{player Class Reference}
+\hypertarget{classplayer}{}\label{classplayer}\index{player@{player}}
+
+
+{\ttfamily \+\#include $<$player.\+hpp$>$}
+
+
+
+Inheritance diagram for player:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=189pt]{classplayer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for player:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=258pt]{classplayer__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classplayer_a86da019cf2c754b7c6651daba916e964}{player}} (int x, int y, SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer)
+\item 
+void \doxymbox{\hyperlink{classplayer_ac2f6d8fa65c1bc3f4fd4580711dbc25b}{draw}} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer)
+\item 
+void \doxymbox{\hyperlink{classplayer_a49d5c788254b650ebd5579a480d2b8b2}{inp\+\_\+handler\+\_\+buff}} (const bool \texorpdfstring{$\ast$}{*}keybuffer, Uint64 delta)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{classSimpleGameObject}{Simple\+Game\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classSimpleGameObject_ab73b4951a7876457b6c250843dd04406}{Simple\+Game\+Object}} (int x, int y)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+glm::\+vec2 \doxymbox{\hyperlink{classplayer_a7075db6c53f8d94cc862e67309a4167d}{velocity}}
+\item 
+\doxymbox{\hyperlink{classSprite}{Sprite}} \doxymbox{\hyperlink{classplayer_a2bbb0a4b4b8edbcc959e56b3d538b2b7}{sprite}}
+\item 
+float \doxymbox{\hyperlink{classplayer_a7f3b90b76d227b050bd084b0986ffd23}{step}} = 1e-\/6
+\item 
+SDL\+\_\+\+FRect \doxymbox{\hyperlink{classplayer_a9fdbcc9bd73265fdbf95d40ed5feafba}{rect}} = \{position.\+x, position.\+y, 32, 32\}
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{classSimpleGameObject}{Simple\+Game\+Object}}}
+\begin{DoxyCompactItemize}
+\item 
+glm::\+vec2 \doxymbox{\hyperlink{classSimpleGameObject_a81bb7e2541fe1fb300c653924d3d12c5}{position}}
+\end{DoxyCompactItemize}
+
+
+\label{classplayer_doc-constructors}
+\Hypertarget{classplayer_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classplayer_a86da019cf2c754b7c6651daba916e964}\index{player@{player}!player@{player}}
+\index{player@{player}!player@{player}}
+\doxysubsubsection{\texorpdfstring{player()}{player()}}
+{\footnotesize\ttfamily \label{classplayer_a86da019cf2c754b7c6651daba916e964} 
+player::\+player (\begin{DoxyParamCaption}\item[{int}]{x}{, }\item[{int}]{y}{, }\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the call graph for this function:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=327pt]{classplayer_a86da019cf2c754b7c6651daba916e964_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=228pt]{classplayer_a86da019cf2c754b7c6651daba916e964_icgraph}
+\end{center}
+\end{figure}
+
+
+\label{classplayer_doc-func-members}
+\Hypertarget{classplayer_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classplayer_ac2f6d8fa65c1bc3f4fd4580711dbc25b}\index{player@{player}!draw@{draw}}
+\index{draw@{draw}!player@{player}}
+\doxysubsubsection{\texorpdfstring{draw()}{draw()}}
+{\footnotesize\ttfamily \label{classplayer_ac2f6d8fa65c1bc3f4fd4580711dbc25b} 
+void player::\+draw (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=222pt]{classplayer_ac2f6d8fa65c1bc3f4fd4580711dbc25b_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classplayer_a49d5c788254b650ebd5579a480d2b8b2}\index{player@{player}!inp\_handler\_buff@{inp\_handler\_buff}}
+\index{inp\_handler\_buff@{inp\_handler\_buff}!player@{player}}
+\doxysubsubsection{\texorpdfstring{inp\_handler\_buff()}{inp\_handler\_buff()}}
+{\footnotesize\ttfamily \label{classplayer_a49d5c788254b650ebd5579a480d2b8b2} 
+void player::\+inp\+\_\+handler\+\_\+buff (\begin{DoxyParamCaption}\item[{const bool \texorpdfstring{$\ast$}{*}}]{keybuffer}{, }\item[{Uint64}]{delta}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Here is the caller graph for this function:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=276pt]{classplayer_a49d5c788254b650ebd5579a480d2b8b2_icgraph}
+\end{center}
+\end{figure}
+
+
+\label{classplayer_doc-variable-members}
+\Hypertarget{classplayer_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classplayer_a9fdbcc9bd73265fdbf95d40ed5feafba}\index{player@{player}!rect@{rect}}
+\index{rect@{rect}!player@{player}}
+\doxysubsubsection{\texorpdfstring{rect}{rect}}
+{\footnotesize\ttfamily \label{classplayer_a9fdbcc9bd73265fdbf95d40ed5feafba} 
+SDL\+\_\+\+FRect player::\+rect = \{position.\+x, position.\+y, 32, 32\}}
+
+\Hypertarget{classplayer_a2bbb0a4b4b8edbcc959e56b3d538b2b7}\index{player@{player}!sprite@{sprite}}
+\index{sprite@{sprite}!player@{player}}
+\doxysubsubsection{\texorpdfstring{sprite}{sprite}}
+{\footnotesize\ttfamily \label{classplayer_a2bbb0a4b4b8edbcc959e56b3d538b2b7} 
+\doxymbox{\hyperlink{classSprite}{Sprite}} player::\+sprite}
+
+\Hypertarget{classplayer_a7f3b90b76d227b050bd084b0986ffd23}\index{player@{player}!step@{step}}
+\index{step@{step}!player@{player}}
+\doxysubsubsection{\texorpdfstring{step}{step}}
+{\footnotesize\ttfamily \label{classplayer_a7f3b90b76d227b050bd084b0986ffd23} 
+float player::\+step = 1e-\/6}
+
+\Hypertarget{classplayer_a7075db6c53f8d94cc862e67309a4167d}\index{player@{player}!velocity@{velocity}}
+\index{velocity@{velocity}!player@{player}}
+\doxysubsubsection{\texorpdfstring{velocity}{velocity}}
+{\footnotesize\ttfamily \label{classplayer_a7075db6c53f8d94cc862e67309a4167d} 
+glm::\+vec2 player::\+velocity}
+
+
+
+The documentation for this class was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+game\+\_\+1/\doxymbox{\hyperlink{player_8hpp}{player.\+hpp}}\end{DoxyCompactItemize}
