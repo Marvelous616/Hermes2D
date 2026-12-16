@@ -14,9 +14,9 @@ public:
   glm::vec2 velocity;
   Sprite sprite;
   float step = 1e-6;
-  SDL_FRect rect = {position.x, position.y, 32, 32};
+  SDL_FRect rect;
   player(int x, int y, SDL_Renderer *renderer) : SimpleGameObject(x, y) {
-    rect = {position.x, position.y, 32, 32};
+    SDL_FRect a = {position.x, position.y, 32, 32};
     velocity = {0, 0};
     sprite = Sprite(renderer, "game_1/assets/player.png");
     SDL_SetTextureScaleMode(sprite.tex, SDL_SCALEMODE_NEAREST);
@@ -30,7 +30,8 @@ public:
     position.x -= keybuffer[SDL_SCANCODE_A] * step * delta;
     position.y += keybuffer[SDL_SCANCODE_S] * step * delta;
     position.y -= keybuffer[SDL_SCANCODE_W] * step * delta;
-    rect = {position.x, position.y, 32, 32};
+    rect.x = position.x;
+    rect.y = position.y;
     // std::cout << keybuffer[SDL_SCANCODE_A] * step << "\n";
   }
 };
